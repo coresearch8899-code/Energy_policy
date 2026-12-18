@@ -1,0 +1,421 @@
+country,test,q,region,comparison,delta_pp,ci_low,ci_high
+Thailand,2024,0.9,system,local_weekly - local_weekday,11.035267349260524,7.023680611437295,15.72980677858726
+Thailand,2024,0.9,system,local_weekly - local_screen,17.178612059158134,11.86417670066723,23.0891753604147
+Thailand,2024,0.9,system,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.9,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.9,north,local_weekly - local_weekday,20.25028441410694,15.216082302292207,26.89847587120916
+Thailand,2024,0.9,north,local_weekly - local_screen,24.004550625711037,19.307694751556742,29.57061749877303
+Thailand,2024,0.9,north,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,north,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.9,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.9,south,local_weekly - local_weekday,20.022753128555177,15.081956076265147,26.2664589961117
+Thailand,2024,0.9,south,local_weekly - local_screen,26.39362912400455,20.273029751189995,32.7914754554304
+Thailand,2024,0.9,south,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.9,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.9,metropolitan,local_weekly - local_weekday,-7.053469852104665,-9.578118105523444,-4.503659299416181
+Thailand,2024,0.9,metropolitan,local_weekly - local_screen,-10.12514220705347,-13.961017338890558,-6.570956231011561
+Thailand,2024,0.9,metropolitan,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,metropolitan,regional_weekly - local_weekly,10.12514220705347,6.4994552414605415,13.865078563190629
+Thailand,2024,0.9,metropolitan,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.9,central,local_weekly - local_weekday,14.562002275312855,12.061181070217309,18.02899205202312
+Thailand,2024,0.9,central,local_weekly - local_screen,27.531285551763368,23.41813994067353,33.932222440143015
+Thailand,2024,0.9,central,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,central,regional_weekly - local_weekly,0.9101251422070534,0.1282051282051282,1.7171977507029053
+Thailand,2024,0.9,central,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.9,northeast,local_weekly - local_weekday,22.070534698521048,17.187169521996616,28.731909541748124
+Thailand,2024,0.9,northeast,local_weekly - local_screen,27.64505119453925,22.11368329773461,33.90105734824224
+Thailand,2024,0.9,northeast,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.9,northeast,regional_weekly - local_weekly,-1.023890784982935,-2.6869740663514166,0.4638236425249065
+Thailand,2024,0.9,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,system,local_weekly - local_weekday,12.5,7.857768912261613,17.403499901341753
+Thailand,2024,0.95,system,local_weekly - local_screen,19.772727272727273,14.545293359123146,25.61843718079673
+Thailand,2024,0.95,system,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.95,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,north,local_weekly - local_weekday,22.727272727272727,17.205477125951532,32.07563268723034
+Thailand,2024,0.95,north,local_weekly - local_screen,28.636363636363637,23.3995702240541,36.574013272790765
+Thailand,2024,0.95,north,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,north,regional_weekly - local_weekly,-2.272727272727273,-4.210761879122358,0.0
+Thailand,2024,0.95,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,south,local_weekly - local_weekday,22.448979591836736,16.207246675600455,30.588513638894042
+Thailand,2024,0.95,south,local_weekly - local_screen,29.024943310657598,23.511989881345656,36.014019505398814
+Thailand,2024,0.95,south,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.95,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,metropolitan,local_weekly - local_weekday,-6.363636363636363,-8.186112723052371,-3.797168869544385
+Thailand,2024,0.95,metropolitan,local_weekly - local_screen,-8.181818181818182,-11.732326287876838,-4.545454545454546
+Thailand,2024,0.95,metropolitan,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,metropolitan,regional_weekly - local_weekly,8.181818181818182,4.294355170315301,11.71184821184821
+Thailand,2024,0.95,metropolitan,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,central,local_weekly - local_weekday,15.909090909090908,12.041162371659754,20.999713672154606
+Thailand,2024,0.95,central,local_weekly - local_screen,31.136363636363637,26.063192509006864,39.5933257918552
+Thailand,2024,0.95,central,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,central,regional_weekly - local_weekly,1.8181818181818181,0.0,3.2538255149392192
+Thailand,2024,0.95,central,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.95,northeast,local_weekly - local_weekday,23.863636363636363,18.44464649360985,31.945833333333326
+Thailand,2024,0.95,northeast,local_weekly - local_screen,31.363636363636363,26.173646305681515,38.42127011744236
+Thailand,2024,0.95,northeast,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.95,northeast,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.95,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,system,local_weekly - local_weekday,15.909090909090908,7.5,46.15384615384615
+Thailand,2024,0.99,system,local_weekly - local_screen,26.136363636363637,15.384615384615385,37.5
+Thailand,2024,0.99,system,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.99,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,north,local_weekly - local_weekday,29.545454545454547,13.953488372093023,51.42857142857143
+Thailand,2024,0.99,north,local_weekly - local_screen,39.77272727272727,27.488636363636363,53.84615384615385
+Thailand,2024,0.99,north,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,north,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.99,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,south,local_weekly - local_weekday,27.272727272727273,15.789473684210526,47.05882352941177
+Thailand,2024,0.99,south,local_weekly - local_screen,34.09090909090909,17.85515873015873,50.02192982456128
+Thailand,2024,0.99,south,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.99,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,metropolitan,local_weekly - local_weekday,-11.363636363636363,-16.39344262295082,0.0
+Thailand,2024,0.99,metropolitan,local_weekly - local_screen,-17.045454545454547,-24.18300653594771,0.0
+Thailand,2024,0.99,metropolitan,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,metropolitan,regional_weekly - local_weekly,12.5,-7.1494708994708995,19.148936170212767
+Thailand,2024,0.99,metropolitan,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,central,local_weekly - local_weekday,17.045454545454547,10.763157894736842,23.28881278538812
+Thailand,2024,0.99,central,local_weekly - local_screen,45.45454545454545,34.81270791749834,82.75862068965517
+Thailand,2024,0.99,central,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,central,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.99,central,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Thailand,2024,0.99,northeast,local_weekly - local_weekday,25.0,3.5661764705882355,47.09752321981424
+Thailand,2024,0.99,northeast,local_weekly - local_screen,36.36363636363637,19.58407394241024,48.648648648648646
+Thailand,2024,0.99,northeast,local_weekly - local_mean,0.0,0.0,0.0
+Thailand,2024,0.99,northeast,regional_weekly - local_weekly,0.0,0.0,0.0
+Thailand,2024,0.99,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,system,local_weekly - local_weekday,2.0547945205479454,-3.426584115531093,7.929697568519627
+India,2023,0.9,system,local_weekly - local_screen,2.0547945205479454,-3.321208647902644,8.224543359508354
+India,2023,0.9,system,local_weekly - local_mean,0.5707762557077626,-2.0897249794028796,3.317362817362815
+India,2023,0.9,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.9,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,north,local_weekly - local_weekday,-8.219178082191782,-15.172530092457986,-2.9134897360703826
+India,2023,0.9,north,local_weekly - local_screen,-8.219178082191782,-15.17664992826399,-2.792250081406711
+India,2023,0.9,north,local_weekly - local_mean,-0.91324200913242,-3.36924423266716,1.066488898228635
+India,2023,0.9,north,regional_weekly - local_weekly,16.438356164383563,8.898574581706947,27.722032051777912
+India,2023,0.9,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,west,local_weekly - local_weekday,18.60730593607306,13.483839853262072,24.0371884689945
+India,2023,0.9,west,local_weekly - local_screen,18.60730593607306,13.701480554119152,23.77632544310151
+India,2023,0.9,west,local_weekly - local_mean,3.65296803652968,0.7406724067240672,6.713954935736541
+India,2023,0.9,west,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.9,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,east,local_weekly - local_weekday,-14.497716894977168,-20.425042075912483,-9.262494977902776
+India,2023,0.9,east,local_weekly - local_screen,-14.497716894977168,-20.703778677462886,-9.533035071648237
+India,2023,0.9,east,local_weekly - local_mean,-4.223744292237443,-6.9671328034945095,-1.3797572007902705
+India,2023,0.9,east,regional_weekly - local_weekly,32.42009132420091,22.35059825937186,46.951528093216155
+India,2023,0.9,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,south,local_weekly - local_weekday,18.036529680365298,13.306201550387597,21.973217365594046
+India,2023,0.9,south,local_weekly - local_screen,18.036529680365298,13.525241396607012,22.108086824287625
+India,2023,0.9,south,local_weekly - local_mean,5.251141552511416,3.827060931899642,6.553444854868096
+India,2023,0.9,south,regional_weekly - local_weekly,1.9406392694063928,0.5033589161396859,3.3824601571578765
+India,2023,0.9,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.9,northeast,local_weekly - local_weekday,-38.470319634703195,-46.8933757768448,-31.693989071038253
+India,2023,0.9,northeast,local_weekly - local_screen,-38.470319634703195,-46.990043134298084,-31.887260175721718
+India,2023,0.9,northeast,local_weekly - local_mean,-19.40639269406393,-25.074433753958978,-15.165074339425262
+India,2023,0.9,northeast,regional_weekly - local_weekly,69.29223744292237,60.725760837833896,80.67172823228823
+India,2023,0.9,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,system,local_weekly - local_weekday,11.415525114155251,2.207344671512824,20.112568311551367
+India,2023,0.95,system,local_weekly - local_screen,9.360730593607306,0.8580027817257341,17.472609714503047
+India,2023,0.95,system,local_weekly - local_mean,2.9680365296803655,-0.5390235387991222,6.427536771231123
+India,2023,0.95,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.95,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,north,local_weekly - local_weekday,-10.502283105022832,-24.280947614280947,-2.6195202177734958
+India,2023,0.95,north,local_weekly - local_screen,-3.65296803652968,-14.758766519823789,4.372487919432773
+India,2023,0.95,north,local_weekly - local_mean,2.2831050228310503,-2.054971049286824,5.511905436280896
+India,2023,0.95,north,regional_weekly - local_weekly,13.698630136986301,4.323816824110353,29.389952153110027
+India,2023,0.95,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,west,local_weekly - local_weekday,28.995433789954337,23.677191613155003,34.13210165035782
+India,2023,0.95,west,local_weekly - local_screen,20.54794520547945,14.529702970297029,25.85063335679099
+India,2023,0.95,west,local_weekly - local_mean,5.707762557077626,2.8060628456990275,8.244546925798089
+India,2023,0.95,west,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.95,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,east,local_weekly - local_weekday,-29.45205479452055,-38.88978494623655,-21.830234964288103
+India,2023,0.95,east,local_weekly - local_screen,-20.54794520547945,-28.38996563299233,-13.655887064477376
+India,2023,0.95,east,local_weekly - local_mean,-6.164383561643835,-9.454668304668305,-3.0079194033935486
+India,2023,0.95,east,regional_weekly - local_weekly,47.945205479452056,32.98130273557909,67.98862903033054
+India,2023,0.95,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,south,local_weekly - local_weekday,20.091324200913242,14.501995710711308,25.593632276096724
+India,2023,0.95,south,local_weekly - local_screen,12.100456621004566,7.301714291340909,17.28958806836421
+India,2023,0.95,south,local_weekly - local_mean,2.5114155251141552,1.02025292875771,3.9925855513307975
+India,2023,0.95,south,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.95,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.95,northeast,local_weekly - local_weekday,-63.926940639269404,-71.47154365904366,-57.93735224586289
+India,2023,0.95,northeast,local_weekly - local_screen,-55.25114155251141,-62.349802435548646,-49.59990306946688
+India,2023,0.95,northeast,local_weekly - local_mean,-28.995433789954337,-36.559223790322584,-24.29834060986425
+India,2023,0.95,northeast,regional_weekly - local_weekly,91.32420091324201,85.87078411961494,97.253861003861
+India,2023,0.95,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,system,local_weekly - local_weekday,7.954545454545454,0.0,14.814814814814815
+India,2023,0.99,system,local_weekly - local_screen,7.954545454545454,0.0,14.893617021276595
+India,2023,0.99,system,local_weekly - local_mean,1.1363636363636365,0.0,9.090909090909092
+India,2023,0.99,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.99,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,north,local_weekly - local_weekday,18.181818181818183,-4.166666666666667,48.275862068965516
+India,2023,0.99,north,local_weekly - local_screen,18.181818181818183,-3.8461538461538463,50.0
+India,2023,0.99,north,local_weekly - local_mean,9.090909090909092,0.0,20.780573593073587
+India,2023,0.99,north,regional_weekly - local_weekly,-13.636363636363637,-45.65217391304348,14.285714285714286
+India,2023,0.99,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,west,local_weekly - local_weekday,14.772727272727273,4.648520084566597,28.575227963525816
+India,2023,0.99,west,local_weekly - local_screen,14.772727272727273,4.8770653029110935,29.475972540045753
+India,2023,0.99,west,local_weekly - local_mean,-3.409090909090909,-13.235737065910701,5.661725067385437
+India,2023,0.99,west,regional_weekly - local_weekly,9.090909090909092,2.8561368209255535,17.333333333333332
+India,2023,0.99,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,east,local_weekly - local_weekday,-22.727272727272727,-30.232917025552684,-9.090909090909092
+India,2023,0.99,east,local_weekly - local_screen,-22.727272727272727,-30.107526881720432,-9.090909090909092
+India,2023,0.99,east,local_weekly - local_mean,0.0,0.0,0.0
+India,2023,0.99,east,regional_weekly - local_weekly,65.9090909090909,45.03228476821192,83.56443947441988
+India,2023,0.99,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,south,local_weekly - local_weekday,0.0,0.0,0.0
+India,2023,0.99,south,local_weekly - local_screen,0.0,0.0,0.0
+India,2023,0.99,south,local_weekly - local_mean,0.0,0.0,0.0
+India,2023,0.99,south,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2023,0.99,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2023,0.99,northeast,local_weekly - local_weekday,-29.545454545454547,-40.0,-21.05263157894737
+India,2023,0.99,northeast,local_weekly - local_screen,-29.545454545454547,-39.77330705009277,-20.754141739530606
+India,2023,0.99,northeast,local_weekly - local_mean,0.0,0.0,0.0
+India,2023,0.99,northeast,regional_weekly - local_weekly,59.09090909090909,47.36842105263158,68.88888888888889
+India,2023,0.99,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,system,local_weekly - local_weekday,21.993127147766323,16.106483700862896,28.305802073234375
+India,2024 Jan-Apr,0.9,system,local_weekly - local_screen,21.993127147766323,15.867031428934979,28.155790676004685
+India,2024 Jan-Apr,0.9,system,local_weekly - local_mean,1.7182130584192439,0.0,4.1673951048951015
+India,2024 Jan-Apr,0.9,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,north,local_weekly - local_weekday,6.8493150684931505,0.3364795495943037,18.784285745408585
+India,2024 Jan-Apr,0.9,north,local_weekly - local_screen,6.8493150684931505,0.23131242197253435,19.643588992974234
+India,2024 Jan-Apr,0.9,north,local_weekly - local_mean,-7.191780821917808,-10.382851809771141,-2.753674540682427
+India,2024 Jan-Apr,0.9,north,regional_weekly - local_weekly,-29.794520547945204,-56.08256282598388,-19.143765557818515
+India,2024 Jan-Apr,0.9,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,west,local_weekly - local_weekday,22.33676975945017,16.33370222812454,29.461006688548952
+India,2024 Jan-Apr,0.9,west,local_weekly - local_screen,22.33676975945017,16.517532073509013,29.674935961688384
+India,2024 Jan-Apr,0.9,west,local_weekly - local_mean,2.0618556701030926,0.0,5.829574160952717
+India,2024 Jan-Apr,0.9,west,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,east,local_weekly - local_weekday,-24.054982817869416,-44.16551849166062,-9.803630651073489
+India,2024 Jan-Apr,0.9,east,local_weekly - local_screen,-24.054982817869416,-44.120900572618424,-9.961090883129867
+India,2024 Jan-Apr,0.9,east,local_weekly - local_mean,-16.151202749140893,-31.580290010741138,-6.249695419103316
+India,2024 Jan-Apr,0.9,east,regional_weekly - local_weekly,34.707903780068726,21.05146371846777,60.65573770491803
+India,2024 Jan-Apr,0.9,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,south,local_weekly - local_weekday,22.68041237113402,13.180458055458056,31.93943959736838
+India,2024 Jan-Apr,0.9,south,local_weekly - local_screen,22.68041237113402,12.902944812858266,32.31713113233794
+India,2024 Jan-Apr,0.9,south,local_weekly - local_mean,6.529209621993127,2.7269642122583297,10.211305064429126
+India,2024 Jan-Apr,0.9,south,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.9,northeast,local_weekly - local_weekday,-60.13745704467354,-67.273788468341,-54.26575203252034
+India,2024 Jan-Apr,0.9,northeast,local_weekly - local_screen,-60.13745704467354,-66.78012996583372,-54.35382882882883
+India,2024 Jan-Apr,0.9,northeast,local_weekly - local_mean,-45.70446735395189,-51.406196213425126,-40.894568690095845
+India,2024 Jan-Apr,0.9,northeast,regional_weekly - local_weekly,84.87972508591065,80.351729194054,90.0
+India,2024 Jan-Apr,0.9,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,system,local_weekly - local_weekday,23.972602739726028,17.2124743852459,30.76923076923077
+India,2024 Jan-Apr,0.95,system,local_weekly - local_screen,15.068493150684931,8.51063829787234,23.276672284158668
+India,2024 Jan-Apr,0.95,system,local_weekly - local_mean,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,north,local_weekly - local_weekday,17.123287671232877,8.551581746920492,25.275387263339066
+India,2024 Jan-Apr,0.95,north,local_weekly - local_screen,11.643835616438356,0.5539772727272736,21.495918608777945
+India,2024 Jan-Apr,0.95,north,local_weekly - local_mean,-8.904109589041095,-20.0,0.0
+India,2024 Jan-Apr,0.95,north,regional_weekly - local_weekly,-34.24657534246575,-55.775,-22.448652537938255
+India,2024 Jan-Apr,0.95,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,west,local_weekly - local_weekday,36.3013698630137,27.083333333333332,43.12005152695739
+India,2024 Jan-Apr,0.95,west,local_weekly - local_screen,21.232876712328768,13.725094876660341,28.30188679245283
+India,2024 Jan-Apr,0.95,west,local_weekly - local_mean,1.36986301369863,0.0,5.660377358490566
+India,2024 Jan-Apr,0.95,west,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,east,local_weekly - local_weekday,-30.136986301369863,-73.86487154150197,-12.118728266269263
+India,2024 Jan-Apr,0.95,east,local_weekly - local_screen,-27.397260273972602,-76.32708665603401,-7.088784021071119
+India,2024 Jan-Apr,0.95,east,local_weekly - local_mean,-15.753424657534246,-49.183696384459914,-3.5208178897949116
+India,2024 Jan-Apr,0.95,east,regional_weekly - local_weekly,45.89041095890411,28.192690487844672,94.44634703196346
+India,2024 Jan-Apr,0.95,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,south,local_weekly - local_weekday,24.65753424657534,11.500502102554446,37.912561576354676
+India,2024 Jan-Apr,0.95,south,local_weekly - local_screen,20.54794520547945,6.248389175257732,34.6173469387755
+India,2024 Jan-Apr,0.95,south,local_weekly - local_mean,4.109589041095891,0.0,8.291234887737472
+India,2024 Jan-Apr,0.95,south,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.95,northeast,local_weekly - local_weekday,-71.23287671232876,-79.76304945054945,-63.19353070175439
+India,2024 Jan-Apr,0.95,northeast,local_weekly - local_screen,-71.23287671232876,-80.31795617939062,-63.119734399543056
+India,2024 Jan-Apr,0.95,northeast,local_weekly - local_mean,-64.38356164383562,-72.54001280409732,-57.46228961575103
+India,2024 Jan-Apr,0.95,northeast,regional_weekly - local_weekly,89.04109589041096,82.91097601598935,95.72649572649573
+India,2024 Jan-Apr,0.95,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,system,local_weekly - local_weekday,3.3333333333333335,0.0,12.5
+India,2024 Jan-Apr,0.99,system,local_weekly - local_screen,3.3333333333333335,0.0,11.770588235294086
+India,2024 Jan-Apr,0.99,system,local_weekly - local_mean,-6.666666666666667,-17.647058823529413,0.0
+India,2024 Jan-Apr,0.99,system,regional_weekly - local_weekly,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,north,local_weekly - local_weekday,20.0,0.0,50.0
+India,2024 Jan-Apr,0.99,north,local_weekly - local_screen,20.0,0.0,50.0
+India,2024 Jan-Apr,0.99,north,local_weekly - local_mean,-3.3333333333333335,-12.5,0.0
+India,2024 Jan-Apr,0.99,north,regional_weekly - local_weekly,-36.666666666666664,-50.0,-25.0
+India,2024 Jan-Apr,0.99,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,west,local_weekly - local_weekday,3.3333333333333335,0.0,7.854747162022699
+India,2024 Jan-Apr,0.99,west,local_weekly - local_screen,3.3333333333333335,0.0,7.936507936507937
+India,2024 Jan-Apr,0.99,west,local_weekly - local_mean,-13.333333333333334,-40.0,-5.555555555555555
+India,2024 Jan-Apr,0.99,west,regional_weekly - local_weekly,13.333333333333334,5.128205128205129,35.714285714285715
+India,2024 Jan-Apr,0.99,west,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,east,local_weekly - local_weekday,-22.580645161290324,-36.36363636363637,0.0
+India,2024 Jan-Apr,0.99,east,local_weekly - local_screen,-22.580645161290324,-36.36363636363637,0.0
+India,2024 Jan-Apr,0.99,east,local_weekly - local_mean,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,east,regional_weekly - local_weekly,77.41935483870968,63.63636363636363,100.0
+India,2024 Jan-Apr,0.99,east,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,south,local_weekly - local_weekday,16.666666666666668,0.0,41.935483870967744
+India,2024 Jan-Apr,0.99,south,local_weekly - local_screen,16.666666666666668,0.0,42.29323308270677
+India,2024 Jan-Apr,0.99,south,local_weekly - local_mean,-6.666666666666667,-17.142857142857142,0.0
+India,2024 Jan-Apr,0.99,south,regional_weekly - local_weekly,6.666666666666667,0.0,17.647058823529413
+India,2024 Jan-Apr,0.99,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,northeast,local_weekly - local_weekday,-6.666666666666667,-14.285714285714286,0.0
+India,2024 Jan-Apr,0.99,northeast,local_weekly - local_screen,-6.666666666666667,-13.88888888888889,0.0
+India,2024 Jan-Apr,0.99,northeast,local_weekly - local_mean,0.0,0.0,0.0
+India,2024 Jan-Apr,0.99,northeast,regional_weekly - local_weekly,20.0,8.695652173913043,31.25
+India,2024 Jan-Apr,0.99,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.9,system,local_weekly - local_mean,0.3412969283276451,-0.3178902801242574,1.0345152282615753
+Brazil,2024,0.9,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.9,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.9,north,local_weekly - local_mean,-8.646188850967008,-10.28431953613419,-7.421862716194969
+Brazil,2024,0.9,north,regional_weekly - local_weekly,11.945392491467576,7.520158603225377,17.343829719387756
+Brazil,2024,0.9,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.9,northeast,local_weekly - local_mean,-10.011376564277588,-12.656562043079775,-8.098762355338023
+Brazil,2024,0.9,northeast,regional_weekly - local_weekly,12.627986348122867,9.9997643732328,16.046418310584823
+Brazil,2024,0.9,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.9,south,local_weekly - local_mean,3.5267349260523324,2.1225415733930286,4.942747831769846
+Brazil,2024,0.9,south,regional_weekly - local_weekly,-3.5267349260523324,-4.9256796600174875,-2.1016503032974176
+Brazil,2024,0.9,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.9,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.9,southeast_centralwest,local_weekly - local_mean,1.2514220705346986,0.5159825731703425,1.991479317438638
+Brazil,2024,0.9,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.9,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.95,system,local_weekly - local_mean,0.9090909090909091,-0.5025442071820057,2.3316251000770403
+Brazil,2024,0.95,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.95,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.95,north,local_weekly - local_mean,-11.363636363636363,-13.802934763392066,-9.627030578117537
+Brazil,2024,0.95,north,regional_weekly - local_weekly,21.59090909090909,18.75,25.514344204697696
+Brazil,2024,0.95,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.95,northeast,local_weekly - local_mean,-15.909090909090908,-20.86421339119181,-12.240115145607415
+Brazil,2024,0.95,northeast,regional_weekly - local_weekly,20.90909090909091,15.645906638517477,26.984597993500067
+Brazil,2024,0.95,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.95,south,local_weekly - local_mean,1.8181818181818181,0.7556437431681003,3.135207844893441
+Brazil,2024,0.95,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.95,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.95,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.95,southeast_centralwest,local_weekly - local_mean,1.3636363636363635,-0.2233547523700556,3.185840707964602
+Brazil,2024,0.95,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.95,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.99,system,local_weekly - local_mean,0.0,0.0,0.0
+Brazil,2024,0.99,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.99,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.99,north,local_weekly - local_mean,-12.5,-16.0,-3.44540229885059
+Brazil,2024,0.99,north,regional_weekly - local_weekly,22.727272727272727,7.6923076923076925,27.586735773217683
+Brazil,2024,0.99,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.99,northeast,local_weekly - local_mean,-29.545454545454547,-41.46579030725372,-21.998780487804886
+Brazil,2024,0.99,northeast,regional_weekly - local_weekly,29.545454545454547,21.428571428571427,40.35274356103023
+Brazil,2024,0.99,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.99,south,local_weekly - local_mean,2.272727272727273,0.0,4.225538415679259
+Brazil,2024,0.99,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.99,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2024,0.99,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2024,0.99,southeast_centralwest,local_weekly - local_mean,0.0,0.0,0.0
+Brazil,2024,0.99,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2024,0.99,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.9,system,local_weekly - local_mean,-1.5981735159817352,-2.5479333935297035,-0.7575757575757576
+Brazil,2025,0.9,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.9,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.9,north,local_weekly - local_mean,-9.132420091324201,-10.65483052372757,-7.99195006024903
+Brazil,2025,0.9,north,regional_weekly - local_weekly,15.525114155251142,10.565755954082173,21.3238693414777
+Brazil,2025,0.9,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.9,northeast,local_weekly - local_mean,-14.383561643835616,-16.41081460674157,-12.71759906759907
+Brazil,2025,0.9,northeast,regional_weekly - local_weekly,23.28767123287671,20.957423681776135,25.759298087739033
+Brazil,2025,0.9,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.9,south,local_weekly - local_mean,1.0273972602739727,0.18066439689667654,2.1333333333333333
+Brazil,2025,0.9,south,regional_weekly - local_weekly,-1.0273972602739727,-2.0454877724614566,-0.1712706800199206
+Brazil,2025,0.9,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.9,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.9,southeast_centralwest,local_weekly - local_mean,0.228310502283105,-0.7235805019895929,1.159462358806083
+Brazil,2025,0.9,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.9,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.95,system,local_weekly - local_mean,-2.0547945205479454,-4.082087380406708,0.0
+Brazil,2025,0.95,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.95,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.95,north,local_weekly - local_mean,-12.557077625570777,-14.824180048507522,-10.810678065098498
+Brazil,2025,0.95,north,regional_weekly - local_weekly,23.28767123287671,19.42876406048313,27.210940113750418
+Brazil,2025,0.95,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.95,northeast,local_weekly - local_mean,-20.319634703196346,-24.19016919584447,-17.01532769556026
+Brazil,2025,0.95,northeast,regional_weekly - local_weekly,30.82191780821918,26.57449557086614,35.2113845865893
+Brazil,2025,0.95,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.95,south,local_weekly - local_mean,1.36986301369863,-0.4675883073064405,3.3079114279299504
+Brazil,2025,0.95,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.95,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.95,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.95,southeast_centralwest,local_weekly - local_mean,1.1415525114155252,0.0,2.6202881751774543
+Brazil,2025,0.95,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.95,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,system,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,system,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.99,system,local_weekly - local_mean,0.0,0.0,0.0
+Brazil,2025,0.99,system,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.99,system,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,north,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,north,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.99,north,local_weekly - local_mean,-15.909090909090908,-20.800833333333333,-9.522200772200781
+Brazil,2025,0.99,north,regional_weekly - local_weekly,25.0,14.492276887871855,34.04255319148936
+Brazil,2025,0.99,north,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,northeast,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,northeast,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.99,northeast,local_weekly - local_mean,-36.36363636363637,-48.14980158730158,-28.260230179028135
+Brazil,2025,0.99,northeast,regional_weekly - local_weekly,36.36363636363637,28.35347908345596,48.2772988505747
+Brazil,2025,0.99,northeast,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,south,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,south,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.99,south,local_weekly - local_mean,1.1363636363636365,0.0,2.6315789473684212
+Brazil,2025,0.99,south,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.99,south,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,southeast_centralwest,local_weekly - local_weekday,0.0,0.0,0.0
+Brazil,2025,0.99,southeast_centralwest,local_weekly - local_screen,0.0,0.0,0.0
+Brazil,2025,0.99,southeast_centralwest,local_weekly - local_mean,0.0,0.0,0.0
+Brazil,2025,0.99,southeast_centralwest,regional_weekly - local_weekly,0.0,0.0,0.0
+Brazil,2025,0.99,southeast_centralwest,local_screen_vs_weekday - local_weekday,0.0,0.0,0.0

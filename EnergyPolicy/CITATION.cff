@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this repository."
+title: "Peak-calendar coverage analysis: Thailand, India and Brazil (code, data and results)"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/coresearch8899-code/Energy_policy"
+authors:
+  - family-names: "[[Family name]]"
+    given-names: "[[Given name]]"
+preferred-citation:
+  type: article
+  title: "When do uniform peak-period calendars misalign with electricity demand? Evidence on policy transferability and regional trade-offs from Thailand, India and Brazil"
+  authors:
+    - family-names: "[[Family name]]"
+      given-names: "[[Given name]]"
+  journal: "Energy Policy (prepared for submission)"

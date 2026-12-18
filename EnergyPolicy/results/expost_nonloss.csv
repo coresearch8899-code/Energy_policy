@@ -1,0 +1,31 @@
+budget,country,test,n_weekend,n_weekend_nonloss_dev,n_weekend_nonloss_test,n_weekend_nonloss_test_gain,best_calendar,best_gain,best_regional
+15,Thailand,2024,480,0,0,0,,,
+25,Thailand,2024,800,0,0,0,,,
+35,Thailand,2024,730,0,0,0,,,
+45,Thailand,2024,660,0,0,0,,,
+55,Thailand,2024,590,0,0,0,,,
+65,Thailand,2024,520,0,0,0,,,
+15,India,2023,480,0,0,0,,,
+25,India,2023,800,0,0,0,,,
+35,India,2023,730,0,0,0,,,
+45,India,2023,660,0,0,0,,,
+55,India,2023,590,0,0,0,,,
+65,India,2023,520,0,0,0,,,
+15,India,2024 Jan-Apr,480,0,0,0,,,
+25,India,2024 Jan-Apr,800,0,2,2,"(10, 3, 12, 5)",31.506849315068493,north: +9.59; west: +28.77; east: +0.68; south: +4.79; northeast: +0.00
+35,India,2024 Jan-Apr,730,0,2,1,"(10, 5, 11, 5)",6.164383561643835,north: +10.96; west: +6.16; east: +0.00; south: +5.48; northeast: +0.00
+45,India,2024 Jan-Apr,660,0,7,4,"(9, 5, 9, 10)",12.32876712328767,north: +15.75; west: +18.49; east: +4.11; south: +4.11; northeast: +0.68
+55,India,2024 Jan-Apr,590,0,0,0,,,
+65,India,2024 Jan-Apr,520,0,8,2,"(9, 11, 17, 5)",8.904109589041095,north: +7.53; west: +15.07; east: +0.68; south: +4.11; northeast: +10.96
+15,Brazil,2024,480,0,0,0,,,
+25,Brazil,2024,800,0,0,0,,,
+35,Brazil,2024,730,0,0,0,,,
+45,Brazil,2024,660,0,0,0,,,
+55,Brazil,2024,590,0,0,0,,,
+65,Brazil,2024,520,0,0,0,,,
+15,Brazil,2025,480,0,0,0,,,
+25,Brazil,2025,800,0,0,0,,,
+35,Brazil,2025,730,0,0,0,,,
+45,Brazil,2025,660,0,0,0,,,
+55,Brazil,2025,590,0,0,0,,,
+65,Brazil,2025,520,0,0,0,,,
