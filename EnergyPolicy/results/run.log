@@ -1,0 +1,92 @@
+﻿policy                 local_mean  local_screen  local_screen_vs_weekday  local_weekday  local_weekly  reference  regional_weekly  thai_screen  thai_weekly
+country  test                                                                                                                                              
+Brazil   2024               97.50         98.41                    98.41          98.41         98.41      98.41            98.41        97.50        76.14
+         2025               96.12         94.06                    94.06          94.06         94.06      94.06            94.06        96.12        78.08
+India    2023               81.51         75.11                    73.06          73.06         84.47      75.11            84.47        73.06        50.68
+         2024 Jan-Apr      100.00         84.93                    76.03          76.03        100.00      84.93           100.00        76.03         2.74
+Thailand 2024               90.00         70.23                    77.50          77.50         90.00      61.14            90.00        70.23        90.00
+ country         test                region                  policy        schedule  delta_pp  ci_low  ci_high
+Thailand         2024                system            local_weekly (13, 11, 19, 5)     28.86   22.91    35.60
+Thailand         2024                system            local_screen  (10, 13, 0, 0)      9.09    7.02    11.75
+Thailand         2024                system local_screen_vs_weekday  (11, 13, 0, 0)     16.36   13.02    20.81
+Thailand         2024                 north            local_weekly (13, 11, 19, 5)     36.14   30.19    44.87
+Thailand         2024                 north            local_screen  (10, 13, 0, 0)      7.50    5.40     9.35
+Thailand         2024                 north local_screen_vs_weekday  (11, 13, 0, 0)     13.41    9.54    16.50
+Thailand         2024                 south            local_weekly (13, 11, 19, 5)     37.64   31.91    44.13
+Thailand         2024                 south            local_screen  (10, 13, 0, 0)      8.62    6.45    10.32
+Thailand         2024                 south local_screen_vs_weekday  (11, 13, 0, 0)     15.19   11.26    17.99
+Thailand         2024          metropolitan            local_weekly (13, 11, 19, 5)     -6.36   -9.52    -2.53
+Thailand         2024          metropolitan            local_screen  (10, 13, 0, 0)      1.82    0.59     3.43
+Thailand         2024          metropolitan local_screen_vs_weekday  (11, 13, 0, 0)      0.00   -1.86     2.17
+Thailand         2024               central            local_weekly (13, 11, 19, 5)     41.59   35.48    51.07
+Thailand         2024               central            local_screen  (10, 13, 0, 0)     10.45    8.61    12.47
+Thailand         2024               central local_screen_vs_weekday  (11, 13, 0, 0)     25.68   20.74    32.59
+Thailand         2024             northeast            local_weekly (13, 11, 19, 5)     40.00   33.88    47.45
+Thailand         2024             northeast            local_screen  (10, 13, 0, 0)      8.64    6.37    10.68
+Thailand         2024             northeast local_screen_vs_weekday  (11, 13, 0, 0)     16.14   11.65    20.09
+   India         2023                system            local_weekly   (9, 9, 7, 10)      9.36    1.43    17.61
+   India         2023                system            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023                system local_screen_vs_weekday  (10, 13, 0, 0)     -2.05   -4.66     1.14
+   India         2023                 north            local_weekly   (9, 9, 7, 10)     -3.65  -14.67     4.31
+   India         2023                 north            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023                 north local_screen_vs_weekday  (10, 13, 0, 0)      6.85    4.61    11.07
+   India         2023                  west            local_weekly   (9, 9, 7, 10)     20.55   14.45    25.95
+   India         2023                  west            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023                  west local_screen_vs_weekday  (10, 13, 0, 0)     -8.45  -11.27    -5.83
+   India         2023                  east            local_weekly   (9, 9, 7, 10)    -20.55  -28.04   -13.16
+   India         2023                  east            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023                  east local_screen_vs_weekday  (10, 13, 0, 0)      8.90    7.30    11.17
+   India         2023                 south            local_weekly   (9, 9, 7, 10)     12.10    7.37    17.69
+   India         2023                 south            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023                 south local_screen_vs_weekday  (10, 13, 0, 0)     -7.99   -9.51    -6.15
+   India         2023             northeast            local_weekly   (9, 9, 7, 10)    -55.25  -63.07   -49.24
+   India         2023             northeast            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India         2023             northeast local_screen_vs_weekday  (10, 13, 0, 0)      8.68    6.27    10.55
+   India 2024 Jan-Apr                system            local_weekly   (9, 9, 7, 10)     15.07    7.89    22.95
+   India 2024 Jan-Apr                system            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr                system local_screen_vs_weekday  (10, 13, 0, 0)     -8.90  -12.73    -5.52
+   India 2024 Jan-Apr                 north            local_weekly   (9, 9, 7, 10)     11.64    1.64    20.72
+   India 2024 Jan-Apr                 north            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr                 north local_screen_vs_weekday  (10, 13, 0, 0)     -5.48   -8.06    -2.75
+   India 2024 Jan-Apr                  west            local_weekly   (9, 9, 7, 10)     21.23   14.21    28.69
+   India 2024 Jan-Apr                  west            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr                  west local_screen_vs_weekday  (10, 13, 0, 0)    -15.07  -18.12   -10.68
+   India 2024 Jan-Apr                  east            local_weekly   (9, 9, 7, 10)    -27.40  -74.08    -7.19
+   India 2024 Jan-Apr                  east            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr                  east local_screen_vs_weekday  (10, 13, 0, 0)      2.74    0.00     4.35
+   India 2024 Jan-Apr                 south            local_weekly   (9, 9, 7, 10)     20.55    7.14    35.14
+   India 2024 Jan-Apr                 south            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr                 south local_screen_vs_weekday  (10, 13, 0, 0)     -4.11   -6.25    -1.15
+   India 2024 Jan-Apr             northeast            local_weekly   (9, 9, 7, 10)    -71.23  -80.16   -63.06
+   India 2024 Jan-Apr             northeast            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+   India 2024 Jan-Apr             northeast local_screen_vs_weekday  (10, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                system            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                system            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                system local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 north            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 north            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 north local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024             northeast            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024             northeast            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024             northeast local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 south            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 south            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024                 south local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024 southeast_centralwest            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024 southeast_centralwest            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2024 southeast_centralwest local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                system            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                system            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                system local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 north            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 north            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 north local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025             northeast            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025             northeast            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025             northeast local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 south            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 south            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025                 south local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025 southeast_centralwest            local_weekly   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025 southeast_centralwest            local_screen   (9, 13, 0, 0)      0.00    0.00     0.00
+  Brazil         2025 southeast_centralwest local_screen_vs_weekday   (9, 13, 0, 0)      0.00    0.00     0.00
